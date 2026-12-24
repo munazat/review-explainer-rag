@@ -54,4 +54,4 @@ Python, PyTorch, NumPy, pandas, scikit-learn.
 
 ## Author and licence
 
-Built by [Munaza Tariq](https://github.com/munazat) as coursework. Review data belongs to its publishers. No licence has been chosen for the code yet.
+Built by [Munaza Tariq](https://github.com/munazat). Review data belongs to its publishers. No licence has been chosen for the code yet.
